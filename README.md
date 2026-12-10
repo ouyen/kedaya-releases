@@ -1,6 +1,6 @@
 # Kedaya 下载
 
-Kedaya 是基于 Chromium 的浏览器。正式主页和下载说明见 [Kedaya 研习导航](https://ouyen.github.io/kedaya-home/)。
+Kedaya 是基于 Chromium 的浏览器。正式主页和下载说明见 [Kedaya 研习导航](https://ouyen.github.io/kedaya-home/)，另有 [Cloudflare 镜像](https://kedaya.0010804.xyz/)。
 
 安装包放在本仓库的 [Releases](https://github.com/ouyen/kedaya-releases/releases)，每个版本附带 SHA-256 校验值。Windows 安装包当前未做 Authenticode 代码签名。
 
